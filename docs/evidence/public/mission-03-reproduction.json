@@ -1,0 +1,119 @@
+{
+  "started_at_utc": "2026-11-30T16:35:01.782300+00:00",
+  "commands": [
+    {
+      "name": "host-build",
+      "argv": [
+        "powershell",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/build.ps1"
+      ],
+      "environment": {},
+      "started_at_utc": "2026-11-30T16:35:01.782353+00:00",
+      "duration_seconds": 71.86,
+      "exit_code": 0
+    },
+    {
+      "name": "qnx-build",
+      "argv": [
+        "powershell",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/build-qnx-image.ps1"
+      ],
+      "environment": {},
+      "started_at_utc": "2026-11-30T16:36:13.644022+00:00",
+      "duration_seconds": 15.027,
+      "exit_code": 0
+    },
+    {
+      "name": "guest-console",
+      "argv": [
+        "python",
+        "-B",
+        "scripts/run-qnx-selftest.py"
+      ],
+      "environment": {},
+      "started_at_utc": "2026-11-30T16:36:28.671423+00:00",
+      "duration_seconds": 8.359,
+      "exit_code": 0
+    },
+    {
+      "name": "qnx-http",
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_demo.py",
+        "-v"
+      ],
+      "environment": {
+        "SG_TEST_MODE": "qnx"
+      },
+      "started_at_utc": "2026-11-30T16:36:37.031278+00:00",
+      "duration_seconds": 31.86,
+      "exit_code": 0
+    },
+    {
+      "name": "js-syntax",
+      "argv": [
+        "node",
+        "--check",
+        "app/web/app.js"
+      ],
+      "environment": {},
+      "started_at_utc": "2026-11-30T16:37:08.892099+00:00",
+      "duration_seconds": 0.267,
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-dom",
+      "argv": [
+        "node",
+        "tests/frontend_state.test.js"
+      ],
+      "environment": {},
+      "started_at_utc": "2026-11-30T16:37:09.159077+00:00",
+      "duration_seconds": 0.153,
+      "exit_code": 0
+    }
+  ],
+  "limits": "Separate source workspace, empty build/logs initially; existing licensed SDK and tool junctions reused. Not a fresh OS/license/download test.",
+  "artifacts": [
+    {
+      "path": "build/seaguardian.exe",
+      "sha256": "4a2f22f198550e123ce8d01e0b66ad713a8907509deceeb4f2b628e715000b4a"
+    },
+    {
+      "path": "build/qnx-x86_64/seaguardian",
+      "sha256": "9bc529670fdb6a0d9745f762f8d46bf431f72eeab510eb0ecaed059a2d98bd77"
+    },
+    {
+      "path": "build/qnx-x86_64/selftest.ifs",
+      "sha256": "b40032e5b47760a23494ed3d507ca1a1603ee42ed084ee5efb031cb2c0d70509"
+    },
+    {
+      "path": "build/qnx-x86_64/live.ifs",
+      "sha256": "1445e25043e31a7432204f55aa108503ab47a96a301103a58e9f7f4f22dc89b9"
+    }
+  ],
+  "passed": true,
+  "finished_at_utc": "2026-11-30T16:37:09.322973+00:00",
+  "source_runtime_commit": "fa829b5bcde939dbe30369eea7378a764060395e",
+  "original_source_head": "f6192d8a7050bdd2f0aaaefb142facf24466e6f7",
+  "original_private_validation_sha256": "828795278755b4cdb0507cc329f5ac12a221c9fa396b7a1712b4788356b1ebd5",
+  "sanitization": "Absolute Python interpreter path replaced with python. Command arguments, exit codes, durations and artifact hashes otherwise retained.",
+  "initial_setup_failure": {
+    "result": "host-build exit 1: no C++17 compiler found",
+    "cause": "Tool junction creation initially denied in restricted shell; initial reproduction ran without compiler junction.",
+    "resolution": "Local junctions created with approved execution permissions; complete rerun passed. Initial raw log retained privately."
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "runtime_source_commit": "fa829b5",
+  "voice": "Kokoro am_michael",
+  "cues": [
+    {
+      "cue": "problem-01",
+      "timecode_start": 0.55,
+      "timecode_end": 6.204,
+      "spoken": "When a small-vessel operator can no longer respond, a status screen is not enough.",
+      "subtitle": "When a small-vessel operator can no longer respond, a status screen is not enough.",
+      "validation": "FRAMING: no quantitative accident/prevention claim",
+      "evidence": "Problem framing; no quantified accident/prevention claim."
+    },
+    {
+      "cue": "problem-02",
+      "timecode_start": 6.364,
+      "timecode_end": 13.973,
+      "spoken": "A local controller must recognize missing signals without mistaking every sensor fault for proof of an accident.",
+      "subtitle": "A local controller must recognize missing signals without mistaking every sensor fault for proof of an accident.",
+      "validation": "FRAMING: no quantitative accident/prevention claim",
+      "evidence": "Problem framing; no quantified accident/prevention claim."
+    },
+    {
+      "cue": "introducing-01",
+      "timecode_start": 15.55,
+      "timecode_end": 22.589,
+      "spoken": "SeaGuardian explores that software problem. A local simulator supplies presence and vessel telemetry.",
+      "subtitle": "SeaGuardian explores that software problem. A local simulator supplies presence and vessel telemetry.",
+      "validation": "PASS",
+      "evidence": "Simulator, dashboard and Mission 04 actual rehearsal."
+    },
+    {
+      "cue": "introducing-02",
+      "timecode_start": 22.749,
+      "timecode_end": 27.891,
+      "spoken": "The dashboard explains controller decisions and preserves incident history.",
+      "subtitle": "The dashboard explains controller decisions and preserves incident history.",
+      "validation": "PASS",
+      "evidence": "Simulator, dashboard and Mission 04 actual rehearsal."
+    },
+    {
+      "cue": "introducing-03",
+      "timecode_start": 28.051,
+      "timecode_end": 33.733,
+      "spoken": "Every sensor input, vessel movement, and control output shown here is simulated.",
+      "subtitle": "Every sensor input, vessel movement, and control output shown here is simulated.",
+      "validation": "PASS",
+      "evidence": "Simulator, dashboard and Mission 04 actual rehearsal."
+    },
+    {
+      "cue": "why-qnx-01",
+      "timecode_start": 35.55,
+      "timecode_end": 41.993,
+      "spoken": "The C plus plus safety engine executes on Q N X eight point zero inside QEMU.",
+      "subtitle": "The C++ safety engine executes on QNX eight point zero inside QEMU.",
+      "validation": "PASS",
+      "evidence": "engine/main.cpp Engine::event/tick, qnx/selftest.build/live.sh and actual QNX console."
+    },
+    {
+      "cue": "why-qnx-02",
+      "timecode_start": 42.153,
+      "timecode_end": 49.997,
+      "spoken": "Heartbeat deadlines, sensor validation, emergency latching, acknowledgment, and recovery guards run in the guest.",
+      "subtitle": "Heartbeat deadlines, sensor validation, emergency latching, acknowledgment, and recovery guards run in the guest.",
+      "validation": "PASS",
+      "evidence": "engine/main.cpp Engine::event/tick, qnx/selftest.build/live.sh and actual QNX console."
+    },
+    {
+      "cue": "why-qnx-03",
+      "timecode_start": 50.157,
+      "timecode_end": 53.835,
+      "spoken": "Python provides the simulator and local dashboard.",
+      "subtitle": "Python provides the simulator and local dashboard.",
+      "validation": "PASS",
+      "evidence": "engine/main.cpp Engine::event/tick, qnx/selftest.build/live.sh and actual QNX console."
+    },
+    {
+      "cue": "normal-01",
+      "timecode_start": 55.55,
+      "timecode_end": 61.522,
+      "spoken": "Fresh stationary inputs permit arming. The simulated vessel can then cruise in NORMAL.",
+      "subtitle": "Fresh stationary inputs permit arming. The simulated vessel can then cruise in NORMAL.",
+      "validation": "PASS",
+      "evidence": "ARM guards, QNX HTTP suites and Mission 04 capture."
+    },
+    {
+      "cue": "sos-gps-01",
+      "timecode_start": 63.55,
+      "timecode_end": 68.329,
+      "spoken": "With acknowledgment disabled, manual S O S latches EMERGENCY.",
+      "subtitle": "With acknowledgment disabled, manual SOS latches EMERGENCY.",
+      "validation": "PASS",
+      "evidence": "SOS/telemetry validation/emergency latching; Mission 02/03 suites and Mission 04 actual footage."
+    },
+    {
+      "cue": "sos-gps-02",
+      "timecode_start": 68.489,
+      "timecode_end": 72.99,
+      "spoken": "Invalid G P S telemetry cannot erase that emergency.",
+      "subtitle": "Invalid GPS telemetry cannot erase that emergency.",
+      "validation": "PASS",
+      "evidence": "SOS/telemetry validation/emergency latching; Mission 02/03 suites and Mission 04 actual footage."
+    },
+    {
+      "cue": "recovery-01",
+      "timecode_start": 75.55,
+      "timecode_end": 82.065,
+      "spoken": "Q N X verifies healthy, stationary inputs for one second before recovery completes.",
+      "subtitle": "QNX verifies healthy, stationary inputs for one second before recovery completes.",
+      "validation": "PASS",
+      "evidence": "ACK/RECOVER/tick guards; QNX HTTP suites and real RECOVERY capture."
+    },
+    {
+      "cue": "heartbeat-01",
+      "timecode_start": 83.55,
+      "timecode_end": 86.857,
+      "spoken": "Now heartbeat stops while telemetry stays fresh.",
+      "subtitle": "Now heartbeat stops while telemetry stays fresh.",
+      "validation": "PASS",
+      "evidence": "3000/6000 ms guest monotonic logic; Mission 02 data and unaccelerated Mission 04 footage."
+    },
+    {
+      "cue": "heartbeat-02",
+      "timecode_start": 87.017,
+      "timecode_end": 91.042,
+      "spoken": "The guest warns after three seconds and escalates after six.",
+      "subtitle": "The guest warns after three seconds and escalates after six.",
+      "validation": "PASS",
+      "evidence": "3000/6000 ms guest monotonic logic; Mission 02 data and unaccelerated Mission 04 footage."
+    },
+    {
+      "cue": "heartbeat-03",
+      "timecode_start": 91.202,
+      "timecode_end": 93.655,
+      "spoken": "We show this wait at normal speed.",
+      "subtitle": "We show this wait at normal speed.",
+      "validation": "PASS",
+      "evidence": "3000/6000 ms guest monotonic logic; Mission 02 data and unaccelerated Mission 04 footage."
+    },
+    {
+      "cue": "replay-01",
+      "timecode_start": 98.55,
+      "timecode_end": 106.507,
+      "spoken": "Incident history retains the transitions. Replay is explicitly read-only and separate from the live controller.",
+      "subtitle": "Incident history retains the transitions. Replay is explicitly read-only and separate from the live controller.",
+      "validation": "PASS",
+      "evidence": "Read-only UI, session/recording tests and lifecycle boundaries."
+    },
+    {
+      "cue": "replay-02",
+      "timecode_start": 106.667,
+      "timecode_end": 110.913,
+      "spoken": "A stopped virtual machine cannot continue protecting a vessel.",
+      "subtitle": "A stopped virtual machine cannot continue protecting a vessel.",
+      "validation": "PASS",
+      "evidence": "Read-only UI, session/recording tests and lifecycle boundaries."
+    },
+    {
+      "cue": "console-01",
+      "timecode_start": 115.55,
+      "timecode_end": 122.538,
+      "spoken": "This is actual captured Q N X serial output, showing the target platform and successful guest tests.",
+      "subtitle": "This is actual captured QNX serial output, showing the target platform and successful guest tests.",
+      "validation": "PASS",
+      "evidence": "Genuine captured QNX identity, self-test 0, expected EOF 4, TESTS_PASSED."
+    },
+    {
+      "cue": "benchmark-01",
+      "timecode_start": 125.55,
+      "timecode_end": 128.771,
+      "spoken": "Twenty guest-clock trials targeted six seconds.",
+      "subtitle": "Twenty guest-clock trials targeted six seconds.",
+      "validation": "PASS",
+      "evidence": "docs/evidence/public/mission-02-summary.json: 20 warm QNX/QEMU trials, nearest-rank p95."
+    },
+    {
+      "cue": "benchmark-02",
+      "timecode_start": 128.931,
+      "timecode_end": 133.139,
+      "spoken": "Minimum: six thousand. Median: six thousand and ten.",
+      "subtitle": "Minimum: six thousand. Median: six thousand and ten.",
+      "validation": "PASS",
+      "evidence": "docs/evidence/public/mission-02-summary.json: 20 warm QNX/QEMU trials, nearest-rank p95."
+    },
+    {
+      "cue": "benchmark-03",
+      "timecode_start": 133.299,
+      "timecode_end": 139.784,
+      "spoken": "Ninety-fifth percentile: six thousand and eighteen. Maximum: six thousand and nineteen.",
+      "subtitle": "Ninety-fifth percentile: six thousand and eighteen. Maximum: six thousand and nineteen.",
+      "validation": "PASS",
+      "evidence": "docs/evidence/public/mission-02-summary.json: 20 warm QNX/QEMU trials, nearest-rank p95."
+    },
+    {
+      "cue": "benchmark-04",
+      "timecode_start": 139.944,
+      "timecode_end": 143.611,
+      "spoken": "Simulation measurements, not worst-case guarantees.",
+      "subtitle": "Simulation measurements, not worst-case guarantees.",
+      "validation": "PASS",
+      "evidence": "docs/evidence/public/mission-02-summary.json: 20 warm QNX/QEMU trials, nearest-rank p95."
+    },
+    {
+      "cue": "closing-01",
+      "timecode_start": 145.55,
+      "timecode_end": 151.36,
+      "spoken": "SeaGuardian is a research prototype, not certified maritime safety equipment.",
+      "subtitle": "SeaGuardian is a research prototype, not certified maritime safety equipment.",
+      "validation": "PASS",
+      "evidence": "KNOWN_LIMITATIONS.md and actual source/test/reproduction guide."
+    },
+    {
+      "cue": "closing-02",
+      "timecode_start": 151.52,
+      "timecode_end": 157.405,
+      "spoken": "Physical sensing and vessel-specific actuation remain future engineering work.",
+      "subtitle": "Physical sensing and vessel-specific actuation remain future engineering work.",
+      "validation": "PASS",
+      "evidence": "KNOWN_LIMITATIONS.md and actual source/test/reproduction guide."
+    },
+    {
+      "cue": "closing-03",
+      "timecode_start": 157.565,
+      "timecode_end": 164.434,
+      "spoken": "Our source, tests, and reproduction guide make today's behavior reviewable. When Every Second Matters.",
+      "subtitle": "Our source, tests, and reproduction guide make today's behavior reviewable. When Every Second Matters.",
+      "validation": "PASS",
+      "evidence": "KNOWN_LIMITATIONS.md and actual source/test/reproduction guide."
+    }
+  ],
+  "on_screen_benchmark": {
+    "samples": 20,
+    "target_ms": 6000,
+    "min_ms": 6000,
+    "median_ms": 6010,
+    "p95_ms": 6018,
+    "max_ms": 6019
+  },
+  "source": "docs/evidence/public/mission-02-summary.json",
+  "limits": "Warm guest monotonic simulation measurements; not physical/host latency or a worst-case guarantee.",
+  "prohibited_claims_made": false
+}

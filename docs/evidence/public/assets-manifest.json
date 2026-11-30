@@ -1,0 +1,46 @@
+{
+  "runtime_source_commit": "fa829b5",
+  "owner": "Arset Kusnadi",
+  "assets": [
+    {
+      "path": "docs/assets/architecture.svg",
+      "sha256": "750e4ef54b71a39164c44acca05d1e2cea6d00356bbfa3a00ac5754f65f76192",
+      "bytes": 3575,
+      "kind": "Original explanatory vector graphic, not a screenshot"
+    },
+    {
+      "path": "docs/assets/dashboard-emergency.jpg",
+      "sha256": "428e4c87598e3a389e9d1707bb6f75029773f7e1bdb4d456849e8800381bf079",
+      "bytes": 112680,
+      "width": 628,
+      "height": 2198,
+      "format": "JPEG",
+      "kind": "Actual unedited browser capture; QNX guest connected"
+    },
+    {
+      "path": "docs/assets/dashboard-normal.jpg",
+      "sha256": "ae9d164818d1b611b85a6b35e898aa8b76c17fdd50388dac765f8c65ed0fb55f",
+      "bytes": 109392,
+      "width": 628,
+      "height": 2141,
+      "format": "JPEG",
+      "kind": "Actual unedited browser capture; QNX guest connected"
+    },
+    {
+      "path": "docs/assets/dashboard-replay.jpg",
+      "sha256": "541da0e003e71089ceffab2135c5b47ae6c747b689d604e2f92596f8a69b5031",
+      "bytes": 135662,
+      "width": 628,
+      "height": 2600,
+      "format": "JPEG",
+      "kind": "Actual unedited browser capture; QNX guest connected"
+    },
+    {
+      "path": "docs/assets/heartbeat-benchmark.svg",
+      "sha256": "02bf724127443be4637bdd0068ab81ac7a458570ba182a46057718a0ed6e7aa9",
+      "bytes": 5639,
+      "kind": "Original explanatory vector graphic, not a screenshot"
+    }
+  ],
+  "notes": "Mission 03 actual application captures and explanatory graphics; see docs/assets/ASSETS.md. No video recorded."
+}

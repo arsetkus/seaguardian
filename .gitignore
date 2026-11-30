@@ -1,0 +1,35 @@
+.tools/
+build/
+logs/
+__pycache__/
+*.pyc
+.recovery/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.dump
+*.dmp
+*.exe
+*.dll
+*.pdb
+*.obj
+*.ifs
+qnx800/
+.qnx/
+# Keep public, reviewed historical evidence under docs/evidence.
+# New raw runs can contain host paths; publish sanitized summaries instead.
+docs/evidence/mission-02/baseline/
+docs/evidence/mission-02/final/
+docs/evidence/mission-03/private/
+# Production media stays local; only the inventory/readme are versioned here.
+media/submission/*
+!media/submission/README.md
+!media/submission/manifest.json

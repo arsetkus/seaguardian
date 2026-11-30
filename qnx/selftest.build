@@ -1,0 +1,39 @@
+# Minimal QNX 8 x86-64 guest, booted by QEMU's multiboot loader.
+[image=0x1400000]
+[virtual=x86_64,multiboot +compress] boot = {
+    startup-x86 -D8250..115200 -zz
+    PATH=/proc/boot:/bin
+    LD_LIBRARY_PATH=/proc/boot
+    procnto-smp-instr
+}
+[+script] startup-script = {
+    SYSNAME=nto
+    TERM=qansi
+    devc-ser8250 -e -b115200 &
+    waitfor /dev/ser1 10
+    reopen /dev/ser1
+    pipe &
+    waitfor /dev/pipe 10
+    display_msg SEAGUARDIAN_QNX_BOOTED
+    [+session] ksh /proc/boot/run-tests.sh &
+}
+[type=link] /tmp=/dev/shmem
+[type=link] /bin/sh=/proc/boot/ksh
+/usr/lib/ldqnx-64.so.2=ldqnx-64.so.2
+libc.so.6
+libgcc_s.so.1
+libm.so.3
+libc++.so.2
+libsecpol.so.1
+libfsnotify.so.1
+libz.so.2
+pipe
+devc-ser8250
+ksh
+toybox
+[type=link] uname=toybox
+[type=link] sleep=toybox
+[type=link] cat=toybox
+[type=link] grep=toybox
+[perms=0555] seaguardian=build/qnx-x86_64/seaguardian
+[perms=0555] run-tests.sh=qnx/run-tests.sh

@@ -1,0 +1,149 @@
+{
+  "source_commit": "fa829b5bcde939dbe30369eea7378a764060395e",
+  "platform": "QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+  "sample_count": 20,
+  "minimum_ms": 6000,
+  "median_ms": 6010.0,
+  "p95_ms": 6018,
+  "maximum_ms": 6019,
+  "p95_method": "nearest rank",
+  "method": "Guest uptime_ms at accepted HB (age=0) to first WARNING and operator_presence_timeout. Fresh stationary TEL every 500 ms; no HB during each trial. Recovery between trials.",
+  "environment": "QNX 8.0 x86_64; QEMU TCG pc/max; 2 vCPU; 512 MiB; one guest, sequential trials",
+  "limits": "Guest monotonic simulation time; not host wall-clock or end-to-end latency. Warm trials in one VM; no independent boots, stress distribution, physical hardware or worst-case guarantee.",
+  "passed": true,
+  "trials": [
+    {
+      "trial": 1,
+      "warning_delay_ms": 3004,
+      "timeout_ms": 6005,
+      "overshoot_ms": 5
+    },
+    {
+      "trial": 2,
+      "warning_delay_ms": 3001,
+      "timeout_ms": 6005,
+      "overshoot_ms": 5
+    },
+    {
+      "trial": 3,
+      "warning_delay_ms": 3007,
+      "timeout_ms": 6005,
+      "overshoot_ms": 5
+    },
+    {
+      "trial": 4,
+      "warning_delay_ms": 3004,
+      "timeout_ms": 6009,
+      "overshoot_ms": 9
+    },
+    {
+      "trial": 5,
+      "warning_delay_ms": 3019,
+      "timeout_ms": 6004,
+      "overshoot_ms": 4
+    },
+    {
+      "trial": 6,
+      "warning_delay_ms": 3000,
+      "timeout_ms": 6019,
+      "overshoot_ms": 19
+    },
+    {
+      "trial": 7,
+      "warning_delay_ms": 3020,
+      "timeout_ms": 6000,
+      "overshoot_ms": 0
+    },
+    {
+      "trial": 8,
+      "warning_delay_ms": 3013,
+      "timeout_ms": 6007,
+      "overshoot_ms": 7
+    },
+    {
+      "trial": 9,
+      "warning_delay_ms": 3019,
+      "timeout_ms": 6010,
+      "overshoot_ms": 10
+    },
+    {
+      "trial": 10,
+      "warning_delay_ms": 3015,
+      "timeout_ms": 6003,
+      "overshoot_ms": 3
+    },
+    {
+      "trial": 11,
+      "warning_delay_ms": 3012,
+      "timeout_ms": 6013,
+      "overshoot_ms": 13
+    },
+    {
+      "trial": 12,
+      "warning_delay_ms": 3001,
+      "timeout_ms": 6010,
+      "overshoot_ms": 10
+    },
+    {
+      "trial": 13,
+      "warning_delay_ms": 3020,
+      "timeout_ms": 6012,
+      "overshoot_ms": 12
+    },
+    {
+      "trial": 14,
+      "warning_delay_ms": 3004,
+      "timeout_ms": 6013,
+      "overshoot_ms": 13
+    },
+    {
+      "trial": 15,
+      "warning_delay_ms": 3007,
+      "timeout_ms": 6014,
+      "overshoot_ms": 14
+    },
+    {
+      "trial": 16,
+      "warning_delay_ms": 3005,
+      "timeout_ms": 6018,
+      "overshoot_ms": 18
+    },
+    {
+      "trial": 17,
+      "warning_delay_ms": 3021,
+      "timeout_ms": 6010,
+      "overshoot_ms": 10
+    },
+    {
+      "trial": 18,
+      "warning_delay_ms": 3019,
+      "timeout_ms": 6012,
+      "overshoot_ms": 12
+    },
+    {
+      "trial": 19,
+      "warning_delay_ms": 3001,
+      "timeout_ms": 6010,
+      "overshoot_ms": 10
+    },
+    {
+      "trial": 20,
+      "warning_delay_ms": 3010,
+      "timeout_ms": 6006,
+      "overshoot_ms": 6
+    }
+  ],
+  "test_results": {
+    "host_executed": 8,
+    "qnx_tests_skipped_in_host_run": 5,
+    "actual_qnx_http_suites": 2,
+    "actual_qnx_lifecycle_tests": 5,
+    "guest_selftest_and_eof": "PASS",
+    "dashboard_dom_harness": "PASS"
+  },
+  "provenance": {
+    "original_private_validation_sha256": "0b6bcf11d6d46c05141863d734e43c96efc954d402c2e432d7c5cb7e562d5881",
+    "original_private_timing_sha256": "60615b1cdbf93f83336b06d923a8e358004f3239ea838eb1e1bee2b6056dbd45",
+    "sanitization": "Derived summary: local paths, process IDs, session IDs and raw runtime recordings omitted. Original Mission 02 evidence preserved privately; no results changed."
+  }
+}

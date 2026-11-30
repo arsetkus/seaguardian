@@ -1,0 +1,176 @@
+{
+  "started_at_utc": "2026-11-30T21:24:29.418Z",
+  "runtime_source_commit": "fa829b5",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "checks": [
+    {
+      "name": "normal vessel operation",
+      "state": "NORMAL",
+      "sensor": "HEALTHY",
+      "output": "IDLE",
+      "runtime": "Controller uptime 2 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:39.825Z"
+    },
+    {
+      "name": "manual SOS",
+      "state": "EMERGENCY",
+      "sensor": "HEALTHY",
+      "output": "REQUESTED",
+      "runtime": "Controller uptime 3 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:40.491Z"
+    },
+    {
+      "name": "emergency persists with invalid GPS",
+      "state": "EMERGENCY",
+      "sensor": "FAULT / STALE",
+      "output": "REQUESTED",
+      "runtime": "Controller uptime 5 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:42.178Z"
+    },
+    {
+      "name": "safe recovery verification window",
+      "state": "RECOVERY",
+      "sensor": "HEALTHY",
+      "output": "CONFIRMED",
+      "runtime": "Controller uptime 7 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:44.494Z"
+    },
+    {
+      "name": "guarded recovery completed",
+      "state": "NORMAL",
+      "sensor": "HEALTHY",
+      "output": "IDLE",
+      "runtime": "Controller uptime 8 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:46.046Z"
+    },
+    {
+      "name": "GPS sensor fault outside emergency",
+      "state": "SENSOR_FAULT",
+      "sensor": "FAULT / STALE",
+      "output": "IDLE",
+      "runtime": "Controller uptime 9 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:46.972Z"
+    },
+    {
+      "name": "operator heartbeat warning",
+      "state": "WARNING",
+      "sensor": "HEALTHY",
+      "output": "IDLE",
+      "runtime": "Controller uptime 13 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:50.886Z"
+    },
+    {
+      "name": "heartbeat loss escalates to emergency",
+      "state": "EMERGENCY",
+      "sensor": "HEALTHY",
+      "output": "REQUESTED",
+      "runtime": "Controller uptime 16 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:53.976Z"
+    },
+    {
+      "name": "incident history and read-only replay",
+      "state": "EMERGENCY",
+      "sensor": "HEALTHY",
+      "output": "REQUESTED",
+      "runtime": "Controller uptime 17 s \u00b7 QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64",
+      "at_utc": "2026-11-30T21:24:54.391Z"
+    }
+  ],
+  "passed": true,
+  "finished_at_utc": "2026-11-30T21:24:54.985Z",
+  "new_twenty_trial_benchmark": false,
+  "reused_benchmark_source": "docs/evidence/public/mission-02-summary.json",
+  "native_terminal_capture": "FAILED: black capture; not in final assets. Genuine output viewer substituted and labeled.",
+  "video": {
+    "path": "media/submission/seaguardian-michael-1080p.mp4",
+    "duration_seconds": 165,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "audio": "aac",
+    "bytes": 6947312,
+    "sha256": "02a32405202202241c27b21562644ae31c4d4a68fd4a5e91a4fb45d5c6c0e6af",
+    "voice": "Kokoro am_michael"
+  },
+  "playback": {
+    "ended": true,
+    "current_time": 165,
+    "playback_rate": 1,
+    "muted": false,
+    "media_error": false,
+    "version": "Michael revision; uninterrupted full playback verified"
+  },
+  "audio_measurement": {
+    "integrated_lufs": -16.2,
+    "true_peak_dbfs": -1.5,
+    "loudness_range_lu": 4.5
+  },
+  "limits": "Automatic decode/metadata/audio-level checks and sampled visual inspection, plus completed browser playback. Owner perceptual listening/approval remains pending.",
+  "narration_revision": {
+    "owner_feedback": "Initial Windows voice too mechanical; requested Michael or Adam",
+    "selected_voice": "am_michael",
+    "preview_voices": [
+      "am_michael",
+      "am_adam"
+    ],
+    "engine": "kokoro-onnx 0.6.1",
+    "execution": "Local CPU, no narration uploaded",
+    "model_artifacts": [
+      {
+        "name": "kokoro-v1.0.onnx",
+        "bytes": 325505369,
+        "sha256": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+        "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx",
+        "seconds": 48.681
+      },
+      {
+        "name": "voices-v1.0.bin",
+        "bytes": 28214398,
+        "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d",
+        "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin",
+        "seconds": 10.659
+      }
+    ]
+  },
+  "source_safe_images": [
+    {
+      "path": "docs/assets/mission-04/devpost-cover.png",
+      "sha256": "591450e43e0dd0323e3b289792b13214ff2925a71d58a7e3b4d0fbc4b9965e21",
+      "bytes": 67469
+    },
+    {
+      "path": "docs/assets/mission-04/emergency.png",
+      "sha256": "e4ac7573eedfc8555e33e58b5f25b0cc7f585db404bb653ab81f4eb001d42577",
+      "bytes": 89724
+    },
+    {
+      "path": "docs/assets/mission-04/normal.png",
+      "sha256": "9f7e6e7cfb942a9cc22376f4ea1d8e1b0ceaca137840fe255d71336f4db203a0",
+      "bytes": 88648
+    },
+    {
+      "path": "docs/assets/mission-04/recovery.png",
+      "sha256": "ebeec22f85c4421205ccc47e6795676218c3ba01f8e7aacb86e07e9cad8b95ef",
+      "bytes": 89345
+    },
+    {
+      "path": "docs/assets/mission-04/replay.png",
+      "sha256": "a484fcb7200b430893df8126eb7716d66f0885e4634cfec8ea2b1bbc4d7cd95f",
+      "bytes": 72772
+    },
+    {
+      "path": "docs/assets/mission-04/warning.png",
+      "sha256": "aa9a8edbe711b3579b497bf2372102102c46d023e59e1e6c57e17238f7d57643",
+      "bytes": 89486
+    },
+    {
+      "path": "docs/assets/mission-04/youtube-thumbnail.png",
+      "sha256": "572de1ba182ce5e3952b0133d40e418ae315234bf7815e248ef19835ec236d46",
+      "bytes": 46566
+    }
+  ]
+}

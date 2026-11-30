@@ -1,0 +1,12 @@
+SELECTED ACTUAL QNX CONSOLE OUTPUT — MISSION 02
+Source commit: fa829b5bcde939dbe30369eea7378a764060395e
+Excerpt only; omitted boot diagnostics/host paths. No output lines fabricated.
+
+QNX localhost 8.0.0 2026/06/05-16:26:03EDT x86pc x86_64
+PASS: startup, normal, SOS, timeout, sensor faults, replay, validation, recovery
+SEAGUARDIAN_QNX_SELFTEST_EXIT=0
+SEAGUARDIAN_QNX_TIMER_EXIT=4
+SEAGUARDIAN_QNX_TIMER_EXPECTED_EXIT=4
+SEAGUARDIAN_QNX_TESTS_PASSED
+{"uptime_ms":6037,"state":"EMERGENCY","reason":"operator_presence_timeout","emergency":true,"output":"REQUESTED","presence_ok":false,"sensor_ok":false,"speed":0,"lat":-8.65,"lon":115.22,"sequence":3,"event_sequence":3,"rejected":0,"runtime_fault":false,"transport_connected":true,"cause":"local_tick","processing_us":0,"record_id":28,"output_dropped":0,"audit_dropped":0}
+{"uptime_ms":7008,"state":"EMERGENCY","reason":"transport_eof","emergency":true,"output":"REQUESTED","presence_ok":false,"sensor_ok":false,"speed":0,"lat":-8.65,"lon":115.22,"sequence":3,"event_sequence":3,"rejected":0,"runtime_fault":false,"transport_connected":false,"cause":"transport_eof","processing_us":0,"record_id":32,"output_dropped":0,"audit_dropped":0}
